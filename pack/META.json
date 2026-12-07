@@ -1,13 +1,18 @@
 {
   "id": "uavguard",
   "reject": "ADVEI-D-26-14095",
-  "status": "trl5_pack_ready",
+  "host": "Measurement / Aerospace PHM",
+  "status": "trl5_pack_ready_user_self_register",
   "fully_registered": false,
-  "host": "Measurement / Aerospace Science and Technology (PHM)",
   "author": "Mohammad Parsa Sohrabi",
   "affiliation": "Petro Pala Toos, Tehran, Iran",
   "email": "oil.ms.sohrabi@gmail.com",
+  "dataset": {
+    "name": "Offboard LDV UAV propeller fault diagnosis",
+    "doi": "10.5281/zenodo.21203159",
+    "url": "https://zenodo.org/records/21203159",
+    "license_note": "See Zenodo record page"
+  },
   "trl": 5,
-  "pack": "C:\\Users\\asus\\Documents\\articles\\uavguard-upload",
-  "repo_pack": "C:\\Users\\asus\\Documents\\companies\\petro pala toos\\AI\\products\\clones\\_reject-mature-5\\articles-UAVGuard\\pack"
+  "pack": "C:\\Users\\asus\\Documents\\articles\\uavguard-upload"
 }

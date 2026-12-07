@@ -1,7 +1,9 @@
 {
-  "remediation": "Remap AEI novelty reject to Measurement/aerospace PHM; domain-shift split-protocol audit on public UAV vibration data",
-  "host": "Measurement / Aerospace Science and Technology (PHM)",
   "reject": "ADVEI-D-26-14095",
+  "reason": "insufficient novelty",
+  "remediation": "Remap to Measurement/aerospace PHM; domain-shift split audit on verified Zenodo LDV DOI 10.5281/zenodo.21203159 (not unrelated Mendeley hits)",
+  "host": "Measurement / Aerospace PHM",
+  "ms": "UAVGuard-REALDATA-manuscript.docx",
   "figs": [
     "f1.png",
     "f2.png",
@@ -9,6 +11,5 @@
     "f4.png",
     "f5.png",
     "f6.png"
-  ],
-  "ms": "UAVGuard-REALDATA-manuscript.docx"
+  ]
 }
