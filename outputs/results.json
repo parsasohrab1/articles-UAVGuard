@@ -48,9 +48,9 @@
     }
   },
   "healthy_only": {
-    "mean_far": NaN,
-    "mean_tpr": NaN,
-    "n_rep": 0,
+    "mean_far": 1.0,
+    "mean_tpr": 1.0,
+    "n_rep": 20,
     "target_far": 0.1
   }
 }
