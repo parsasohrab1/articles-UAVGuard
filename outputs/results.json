@@ -1,0 +1,56 @@
+{
+  "dataset": {
+    "doi": "10.5281/zenodo.21203159",
+    "url": "https://zenodo.org/records/21203159",
+    "n_windows": 121,
+    "n_recordings": 11
+  },
+  "detection": {
+    "random": {
+      "pooled": 0.9318181818181819,
+      "min_fold": 0.8
+    },
+    "recording": {
+      "pooled": 0.7575757575757576,
+      "min_fold": 0.6363636363636364
+    },
+    "leave_severity": {
+      "mean": 0.6666666666666666,
+      "per": [
+        0.0,
+        1.0,
+        1.0
+      ]
+    },
+    "logistic_random": {
+      "pooled": 0.9141414141414141,
+      "min_fold": 0.825
+    }
+  },
+  "fault_type": {
+    "random": {
+      "pooled": 0.9292929292929294,
+      "min_fold": 0.8968253968253969
+    },
+    "recording": {
+      "pooled": 0.40404040404040403,
+      "min_fold": 0.045454545454545456
+    }
+  },
+  "severity": {
+    "random": {
+      "pooled": 0.8888888888888888,
+      "min_fold": 0.8015873015873015
+    },
+    "recording": {
+      "pooled": 0.41414141414141414,
+      "min_fold": 0.0
+    }
+  },
+  "healthy_only": {
+    "mean_far": NaN,
+    "mean_tpr": NaN,
+    "n_rep": 0,
+    "target_far": 0.1
+  }
+}

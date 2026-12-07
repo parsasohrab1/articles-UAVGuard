@@ -1,0 +1,14 @@
+{
+  "remediation": "Remap AEI novelty reject to Measurement/aerospace PHM; domain-shift split-protocol audit on public UAV vibration data",
+  "host": "Measurement / Aerospace Science and Technology (PHM)",
+  "reject": "ADVEI-D-26-14095",
+  "figs": [
+    "f1.png",
+    "f2.png",
+    "f3.png",
+    "f4.png",
+    "f5.png",
+    "f6.png"
+  ],
+  "ms": "UAVGuard-REALDATA-manuscript.docx"
+}
